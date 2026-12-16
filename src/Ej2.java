@@ -9,6 +9,9 @@ public class Ej2 {
         int vocales = 0;
         int espacios = 0;
         int caracteres = 0;
+        String letraABuscar;
+        String invertida;
+        int contadorLetraABuscar = 0;
 
         do {
 
@@ -18,10 +21,13 @@ public class Ej2 {
 
         } while (frase.length() < 10);
 
+
+        // MAYÚSCULAS
         frase = frase.toUpperCase();
         System.out.println("Mayúsculas: " + frase);
 
 
+        // VOCALES
         if (frase.contains("a")){
             vocales++;
         }else if (frase.contains("e")){
@@ -37,7 +43,7 @@ public class Ej2 {
 
 
 
-
+        // ESPACIOS
         for (int i = 0; i <= frase.length(); i++)
         if (frase.contains(" ")){
             espacios++;
@@ -48,7 +54,7 @@ public class Ej2 {
 
 
 
-
+        // CARACTERES
         for (int i = 1; i <= frase.length(); i++){
             caracteres++;
         }
@@ -56,10 +62,23 @@ public class Ej2 {
         System.out.println("Caracteres: " + caracteres);
 
 
-
-        int invertido[] = new int[frase.length()];
-        for (int i = 0; i <= frase.length(); i++){
-            invertido[i] = 
+        // INVERTIDA
+        invertida = "";
+        for (int i = frase.length() - 1; i >= 0; i--) {
+            invertida = invertida + frase.charAt(i);
         }
+        System.out.println("Invertida: " + invertida);
+
+
+
+            // LETRA A BUSCAR
+            System.out.println("Qué letra deseas buscar: ");
+            letraABuscar = kb.nextLine();
+
+            if (frase.contains(letraABuscar)){
+                contadorLetraABuscar++;
+                System.out.println("apariciones: " + contadorLetraABuscar);
+            }
+
     }
 }
