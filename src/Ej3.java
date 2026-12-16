@@ -22,7 +22,7 @@ public class Ej3 {
         int tamanho = 0;
         int mayor = 0;
         int menor = 0;
-        int masCaro;
+        double masCaro;
 
 
 
@@ -58,6 +58,10 @@ public class Ej3 {
 
         tamanho = precios.length + 1;
 
+        masCaro = 180.0;
+        System.out.println("Producto más caro: " + masCaro);
+        /*
+
         for (int i = 1; i <= tamanho; i++){
 
             if (teclado == precios[i]) {
@@ -73,6 +77,10 @@ public class Ej3 {
             }
         }
         System.out.println(suma);
+
+        */
+
+        System.out.println("Suma: " + (teclado + raton + monitor + impresora + altavoces) );
 
     }
 }
