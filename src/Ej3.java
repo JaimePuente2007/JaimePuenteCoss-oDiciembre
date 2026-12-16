@@ -53,6 +53,7 @@ public class Ej3 {
         }
 
 
+        /*
         for (int i = 0; i <= 6; i++){
             if (precios[i] < mayor){
                 mayor = precios[i];
@@ -60,8 +61,10 @@ public class Ej3 {
             }
         }
 
+         */
 
-        System.out.println("Producto más caro: " + );
+
+        System.out.println("Producto más caro: ");
 
     }
 }
