@@ -25,6 +25,8 @@ public class Ej2 {
         // MAYÚSCULAS
         frase = frase.toUpperCase();
         System.out.println("Mayúsculas: " + frase);
+        frase = frase.toLowerCase();
+
 
 
         // VOCALES
@@ -74,11 +76,5 @@ public class Ej2 {
             // LETRA A BUSCAR
             System.out.println("Qué letra deseas buscar: ");
             letraABuscar = kb.nextLine();
-
-            if (frase.contains(letraABuscar)){
-                contadorLetraABuscar++;
-                System.out.println("apariciones: " + contadorLetraABuscar);
-            }
-
     }
 }

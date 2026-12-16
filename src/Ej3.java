@@ -21,6 +21,7 @@ public class Ej3 {
 
         int mayor = 0;
         int menor = 0;
+        int masCaro;
 
         System.out.println("LISTADO DE PRODUCTOS \n" +
                 "\n" +
@@ -39,32 +40,26 @@ public class Ej3 {
         respuesta = kb.nextLine();
 
         if (respuesta.equalsIgnoreCase("teclado")){
-            System.out.println(teclado);
+            System.out.println("Precio: " + teclado);
         } else if (respuesta.equalsIgnoreCase("Ratón")) {
-            System.out.println(raton);
+            System.out.println("Precio: " + raton);
         } else if (respuesta.equalsIgnoreCase("Monitor")) {
-            System.out.println(monitor);
+            System.out.println("Precio: " + monitor);
         } else if (respuesta.equalsIgnoreCase("Impresora")) {
-            System.out.println(impresora);
+            System.out.println("Precio: " + impresora);
         } else if (respuesta.equalsIgnoreCase("Altavoces")) {
-            System.out.println(altavoces);
+            System.out.println("Precio: " + altavoces);
         }else {
             System.out.println("Producto no encontrado");
         }
 
 
-        /*
-        for (int i = 0; i <= 6; i++){
-            if (precios[i] < mayor){
-                mayor = precios[i];
-                if (precios < menor)
-            }
+        for (int i = 0; i <= precios.length; i++){
+            if (precios[i] > precios.length){}
         }
 
-         */
 
-
-        System.out.println("Producto más caro: ");
+        System.out.println("Suma de productos: " + (25.5 + 15.0 + 180.0 + 95.0 + 40.0 + " €"));
 
     }
 }
