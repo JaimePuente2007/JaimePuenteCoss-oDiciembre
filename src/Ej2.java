@@ -7,6 +7,8 @@ public class Ej2 {
 
         String frase;
         int vocales = 0;
+        int espacios = 0;
+        int caracteres = 0;
 
         do {
 
@@ -19,6 +21,7 @@ public class Ej2 {
         frase = frase.toUpperCase();
         System.out.println("Mayúsculas: " + frase);
 
+
         if (frase.contains("a")){
             vocales++;
         }else if (frase.contains("e")){
@@ -30,9 +33,33 @@ public class Ej2 {
         }else if (frase.contains("u")) {
             vocales++;
         }
-
-
         System.out.println("Número de vocales: " + vocales);
 
+
+
+
+        for (int i = 0; i <= frase.length(); i++)
+        if (frase.contains(" ")){
+            espacios++;
+            i++;
+
+        }
+        System.out.println("Espacios: " + espacios);
+
+
+
+
+        for (int i = 1; i <= frase.length(); i++){
+            caracteres++;
+        }
+
+        System.out.println("Caracteres: " + caracteres);
+
+
+
+        int invertido[] = new int[frase.length()];
+        for (int i = 0; i <= frase.length(); i++){
+            invertido[i] = 
+        }
     }
 }
