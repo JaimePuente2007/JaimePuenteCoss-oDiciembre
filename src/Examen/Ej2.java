@@ -1,3 +1,5 @@
+package Examen;
+
 import java.util.Scanner;
 
 public class Ej2 {

@@ -1,4 +1,4 @@
-// Escribe un programa que solicite cuántos números desea generar el usuario.
+package Examen;// Escribe un programa que solicite cuántos números desea generar el usuario.
 // La cantidad debe estar comprendida entre 5 y 15, ambos incluidos.
 // Genera esa cantidad de números aleatorios entre 1 y 100 y guárdalos en un array de enteros.
 

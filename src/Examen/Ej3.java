@@ -1,4 +1,4 @@
-// Escribe un programa para consultar los nombres y los precios de cinco productos.
+package Examen;// Escribe un programa para consultar los nombres y los precios de cinco productos.
 // Debes mantener relacionados los nombres con sus precios mediante la posición que ocupan.
 
 import java.util.Scanner;
