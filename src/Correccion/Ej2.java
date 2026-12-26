@@ -12,8 +12,10 @@ public class Ej2 {
 
         String frase;
         String mayusculas;
+        String letra;
         int vocales = 0;
         int espacios = 0;
+        int apariciones = 0;
 
 
         do {
@@ -29,7 +31,7 @@ public class Ej2 {
 
 
         // Vocales
-        for (int i = 0; i < frase.length(); i++){
+        for (int i = 0; i <= frase.length(); i++){
             if (frase.contains("a")){
                 vocales++;
             } else if (frase.contains("e")) {
@@ -45,7 +47,8 @@ public class Ej2 {
         System.out.println("vocales -> " + vocales);
 
 
-        for (int i = 0; i < frase.length(); i++){
+        // Espacios
+        for (int i = 0; i <= frase.length(); i++){
             if (frase.contains(" ")){
                 espacios++;
             }
@@ -53,6 +56,17 @@ public class Ej2 {
         System.out.println("Espacios -> " + espacios);
 
 
+
+        // Letra a buscar
+
+        System.out.println("¿Que letra desea buscar?");
+        letra = kb.nextLine();
+        for (int i = 0; i <= frase.length(); i++){
+            if (frase.contains(letra)){
+                apariciones++;
+            }
+        }
+        System.out.println("Apariciones -> " + apariciones);
 
 
 
